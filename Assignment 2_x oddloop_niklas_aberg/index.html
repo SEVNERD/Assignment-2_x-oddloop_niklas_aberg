@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>uppgift3</title>
+  </head>
+  <body>
+    <!-- Detta är för 2a -->
+
+    <script>
+      for (let i = 1; i <= 10; i++) {
+        // sluta loopen på 10
+
+        if (i === 5) {
+          document.write("Q "); //byta ut 5 under loopen med Q
+        } else if (i % 2 === 0) {
+          document.write("X ");
+        } else {
+          document.write("O ");
+        }
+      }
+    </script>
+
+    <!-- Detta är för del 2 -->
+
+    <script>
+      for (let i = 1; i <= 20; i++) {
+        let spaces = Math.floor(Math.random() * 5) + 1; //random nummer 1-5
+        document.write("O" + "&nbsp;".repeat(spaces));
+      }
+    </script>
+
+    <!-- Detta är för 2c -->
+
+    <script>
+      let names = ["kiruna", "uppsala", "malmo", "gothenburg", "stockholm"];
+
+      for (let i = 0; i < names.length; i++) {
+        names[i] = names[i].charAt(0).toUpperCase() + names[i].slice(1);
+
+        for (let j = 0; j < names[i].length; j++) {
+          console.log(names[i][j]);
+        }
+      }
+    </script>
+  </body>
+</html>
